@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="shopify-api-key" content="%VITE_SHOPIFY_API_KEY%" />
+    <script src="https://cdn.shopify.com/shopifycloud/app-bridge.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <title>Stock App</title>
+  </head>
+  <body>
+    <ui-nav-menu>
+      <a href="#/orders" rel="home">Orders</a>
+      <a href="#/update">Update stock</a>
+      <a href="#/po">Purchase orders</a>
+      <a href="#/bins">Bins</a>
+      <a href="#/stocktakes">Stocktakes</a>
+      <a href="#/barcodes">Barcodes</a>
+      <a href="#/history">History</a>
+    </ui-nav-menu>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

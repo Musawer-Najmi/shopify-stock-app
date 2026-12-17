@@ -1,0 +1,16 @@
+name = "Stock App"
+client_id = "your_client_id"
+application_url = "https://your-worker.your-subdomain.workers.dev"
+embedded = true
+
+[build]
+
+[access_scopes]
+scopes = "read_orders,read_all_orders,write_orders,read_products,write_products,read_inventory,write_inventory,read_locations,read_merchant_managed_fulfillment_orders"
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = ["https://your-worker.your-subdomain.workers.dev/api/auth"]
+
+[webhooks]
+api_version = "2026-10"

@@ -1,0 +1,21 @@
+name = "stock-app"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "../web/dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stock-app"
+database_id = "your-d1-database-id"
+migrations_dir = "migrations"
+
+[vars]
+SHOP_DOMAIN = "your-store.myshopify.com"
+SHOPIFY_API_KEY = "your_client_id"
+DEFAULT_LOCATION_ID = "gid://shopify/Location/1000000001"
